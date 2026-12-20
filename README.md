@@ -24,6 +24,18 @@ Official public companion repository for **[ZeroKEV](https://zerokev.com)** — 
 
 ---
 
+## ZeroShield v2.0.0 — Quick Install (Pre-Compiled Static Binaries)
+
+Open-source (Apache-2.0) active-incident network shield and autonomous AI-agent containment engine with zero third-party runtime dependencies:
+
+```sh
+curl -fsSL https://zerokev.com/zeroshield/install.sh | sh
+```
+
+Pre-compiled static archives for `linux-amd64` (musl), `linux-arm64` (musl), `darwin-arm64`, and `darwin-amd64` are published under [GitHub Releases](https://github.com/mannysinghx/zerokev-tools/releases/tag/zeroshield-v2.0.0) and mirrored first-party at [zerokev.com/platform/zeroshield](https://zerokev.com/platform/zeroshield). Readable installer and checksums live in [`./zeroshield/`](./zeroshield/).
+
+---
+
 ## ZeroKEV Pulse CLI — Quick Install
 
 Install via the hosted installer on [zerokev.com](https://zerokev.com/free-tools/pulse) (SHA-256 verified before install):

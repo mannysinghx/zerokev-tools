@@ -1,0 +1,6 @@
+ce093bead97c6f22b72a53e8ec13acf3b9ab616e6cd26323e56ac4d0bac6b72e  zeroshield-v2.0.0.tar.gz
+0e3f6b70d794c21ac1d21cb7d1188e07ea0599d302b1f00fe4a493f8620d4e43  install.sh
+832dc7f737263f111aa410ee17cfcb30cba8fc81d8af7f4ec0e5a910c35b07f1  zeroshield-v2.0.0-linux-amd64.tar.gz
+49f3f03ab18ecc6ee74654a441438522dd616ea85e269254f589073c475d268f  zeroshield-v2.0.0-linux-arm64.tar.gz
+1aee6cd5a6a2c0ed0b45481e955d00e5634ea207c256711429d4805f373d7d99  zeroshield-v2.0.0-darwin-arm64.tar.gz
+f9b957748ebfdeea416a64afc66a680d9ec1ed1ba3dfae6d8f58d734842989d0  zeroshield-v2.0.0-darwin-amd64.tar.gz
