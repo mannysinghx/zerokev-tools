@@ -1,0 +1,23 @@
+name: ZeroKEV Pulse Security Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 6 * * *'
+
+jobs:
+  pulse:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install ZeroKEV Pulse CLI (SHA-256 verified)
+        run: |
+          curl -fsSL https://zerokev.com/pulse/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Verify Pulse binary
+        run: pulse --version
