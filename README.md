@@ -4,11 +4,11 @@
 [![Critical CVEs](https://img.shields.io/badge/ZeroKEV-Live_Critical_CVEs-ef4444)](https://zerokev.com/cve/critical)
 [![Zero-Upload Scanner](https://img.shields.io/badge/Scanner-Zero--Upload_Browser-0ea5e9)](https://zerokev.com/vuln-scanner)
 [![SBOM Builder](https://img.shields.io/badge/SBOM-CycloneDX_%26_SPDX-14b8a6)](https://zerokev.com/sbom-builder)
-[![License](https://img.shields.io/badge/License-Apache_2.0-10b981)](./LICENSE)
+[![License](https://img.shields.io/badge/License-Proprietary-475569)](./LICENSE)
 
 Official public companion repository for **[ZeroKEV](https://zerokev.com)** — predictive exploitation and threat intelligence that helps security teams **know what attackers will exploit before CISA KEV confirmation**.
 
-> This repository hosts **free CLI installers, CI/CD templates, STIX 2.1 / TAXII 2.1 quickstarts, and live embeddable SVG security badges**. The core ZeroKEV web platform remains proprietary and closed-source.
+> This repository hosts **free CLI installers, CI/CD templates, STIX 2.1 / TAXII 2.1 quickstarts, and live embeddable SVG security badges**. They are free to use, but they are not open source. ZeroShield is the only open-source ZeroKEV product.
 
 ---
 
@@ -24,15 +24,11 @@ Official public companion repository for **[ZeroKEV](https://zerokev.com)** — 
 
 ---
 
-## ZeroShield v2.0.0 — Quick Install (Pre-Compiled Static Binaries)
+## ZeroShield
 
-Open-source (Apache-2.0) active-incident network shield and autonomous AI-agent containment engine with zero third-party runtime dependencies:
+ZeroShield is the open-source ZeroKEV product (Apache-2.0). Its source code and documentation are in their own repository: [github.com/mannysinghx/zeroshield](https://github.com/mannysinghx/zeroshield).
 
-```sh
-curl -fsSL https://zerokev.com/zeroshield/install.sh | sh
-```
-
-Pre-compiled static archives for `linux-amd64` (musl), `linux-arm64` (musl), `darwin-arm64`, and `darwin-amd64` are published under [GitHub Releases](https://github.com/mannysinghx/zerokev-tools/releases/tag/zeroshield-v2.0.0) and mirrored first-party at [zerokev.com/platform/zeroshield](https://zerokev.com/platform/zeroshield). Readable installer and checksums live in [`./zeroshield/`](./zeroshield/).
+Version 2.0.0, which was offered here before, has been withdrawn. Please do not install it.
 
 ---
 
@@ -85,4 +81,4 @@ See [`./badges/README.md`](./badges/README.md) for Markdown and HTML snippets co
 
 ## License
 
-Licensed under the [Apache License 2.0](./LICENSE).
+Proprietary. You may download and run these files, and copy the examples and badge snippets into your own projects: see [LICENSE](./LICENSE). Copies received earlier under the Apache License 2.0 keep that licence.
